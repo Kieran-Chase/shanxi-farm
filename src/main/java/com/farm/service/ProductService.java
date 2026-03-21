@@ -18,14 +18,28 @@ import java.util.Map;
 public class ProductService {
     @Autowired private ProductMapper productMapper;
 
-    public IPage<Product> getProductList(int page, int size, Long categoryId, String keyword, Integer status) {
+    /**
+     * 通用产品列表查询
+     * @param adminMode true=管理端（不强制过滤 status=1），false=买家端（默认只查已上架）
+     */
+    public IPage<Product> getProductList(int page, int size, Long categoryId, String keyword, Integer status, boolean adminMode) {
         LambdaQueryWrapper<Product> qw = new LambdaQueryWrapper<>();
         if (categoryId != null) qw.eq(Product::getCategoryId, categoryId);
         if (StringUtils.hasText(keyword)) qw.like(Product::getName, keyword);
-        if (status != null) qw.eq(Product::getStatus, status);
-        else qw.eq(Product::getStatus, 1); // 默认只查已上架
+        if (status != null) {
+            qw.eq(Product::getStatus, status);
+        } else if (!adminMode) {
+            // 买家端不传 status 时，默认只展示已上架（status=1）
+            qw.eq(Product::getStatus, 1);
+        }
+        // adminMode=true 且 status=null 时不加 status 条件，查全部
         qw.orderByDesc(Product::getCreateTime);
         return productMapper.selectPage(new Page<>(page, size), qw);
+    }
+
+    /** 买家端/公开接口：默认只查已上架产品 */
+    public IPage<Product> getProductList(int page, int size, Long categoryId, String keyword, Integer status) {
+        return getProductList(page, size, categoryId, keyword, status, false);
     }
 
     public Map<String, Object> getProductDetail(Long id) {

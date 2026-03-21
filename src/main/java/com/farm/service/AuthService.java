@@ -23,8 +23,10 @@ public class AuthService {
         User user = userMapper.selectOne(new LambdaQueryWrapper<User>().eq(User::getUsername, dto.getUsername()));
         if (user == null) throw new RuntimeException("用户不存在");
         if (!passwordEncoder.matches(dto.getPassword(), user.getPassword())) throw new RuntimeException("密码错误");
+        // 校验前端选择的身份与数据库中的角色是否一致
+        if (!user.getRole().equals(dto.getRole())) throw new RuntimeException("选择的登录身份与账号不匹配");
         if (user.getStatus() != null && user.getStatus() == 0) throw new RuntimeException("账号已被禁用");
-        if (user.getStatus() != null && user.getStatus() == 2) throw new RuntimeException("账号待审核");
+        if (user.getStatus() != null && user.getStatus() == 2) throw new RuntimeException("账号待审核，请等待管理员审核");
         String token = jwtUtil.generateToken(user.getId(), user.getUsername(), user.getRole());
         Map<String, Object> result = new HashMap<>();
         result.put("token", token);

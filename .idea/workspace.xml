@@ -4,12 +4,57 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4329cf86-0fbf-41e4-b1d7-4cacf402d8f7" name="更改" comment="" />
+    <list default="true" id="4329cf86-0fbf-41e4-b1d7-4cacf402d8f7" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/farm/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/farm/config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/farm/controller/ConsultationController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/farm/controller/ConsultationController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/farm/controller/DashboardController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/farm/controller/DashboardController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/farm/controller/ProductController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/farm/controller/ProductController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/farm/dto/LoginDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/farm/dto/LoginDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/farm/entity/SystemLog.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/farm/entity/SystemLog.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/farm/mapper/ConsultationMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/farm/mapper/ConsultationMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/farm/mapper/OrderMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/farm/mapper/OrderMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/farm/mapper/ProductMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/farm/mapper/ProductMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/farm/service/AuthService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/farm/service/AuthService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/farm/service/ConsultationService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/farm/service/ConsultationService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/farm/service/DashboardService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/farm/service/DashboardService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/farm/service/FileService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/farm/service/FileService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/farm/service/ProductService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/farm/service/ProductService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/farm/config/SecurityConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/farm/config/SecurityConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/farm/controller/ConsultationController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/farm/controller/ConsultationController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/farm/controller/DashboardController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/farm/controller/DashboardController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/farm/controller/ProductController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/farm/controller/ProductController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/farm/dto/LoginDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/farm/dto/LoginDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/farm/entity/SystemLog.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/farm/entity/SystemLog.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/farm/mapper/ConsultationMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/farm/mapper/ConsultationMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/farm/mapper/OrderMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/farm/mapper/OrderMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/farm/mapper/ProductMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/farm/mapper/ProductMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/farm/service/AuthService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/farm/service/AuthService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/farm/service/ConsultationService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/farm/service/ConsultationService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/farm/service/DashboardService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/farm/service/DashboardService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/farm/service/FileService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/farm/service/FileService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/farm/service/ProductService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/farm/service/ProductService.class" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Kieran-Chase&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Kieran-Chase/shanxi-farm.git&quot;,
+    &quot;accountId&quot;: &quot;7b6c587f-8133-4d7e-8449-5794077cf861&quot;
+  }
+}</component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
@@ -27,24 +72,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "Spring Boot.FarmApplication.executor": "Run",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/xwechat_files/wxid_zrme1zdqrisy22_37b1/msg/file/2026-03/shanxi-farm(1)/shanxi-farm/backend",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "MavenSettings",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.FarmApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/xwechat_files/wxid_zrme1zdqrisy22_37b1/msg/file/2026-03/shanxi-farm(1)/shanxi-farm/backend&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql_aurora&quot;
+    ]
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="FarmApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="shanxi-farm" />
@@ -65,7 +117,6 @@
     <attachedChunks>
       <set>
         <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
-        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.30387.90" />
       </set>
     </attachedChunks>
   </component>
@@ -79,7 +130,7 @@
       <workItem from="1773365470146" duration="1860000" />
       <workItem from="1773417226591" duration="6000" />
       <workItem from="1773491020690" duration="1166000" />
-      <workItem from="1773566716465" duration="6186000" />
+      <workItem from="1773566716465" duration="26025000" />
     </task>
     <servers />
   </component>

@@ -34,6 +34,17 @@ public class ConsultationController {
         return Result.ok();
     }
 
+    /**
+     * 农户查看自己名下产品的待回复咨询
+     * 权限：ROLE_FARMER（已在 SecurityConfig 中配置）
+     */
+    @GetMapping("/farmer/pending")
+    public Result<IPage<Consultation>> farmerPending(
+            @RequestParam(defaultValue = "1") int page,
+            @RequestParam(defaultValue = "10") int size) {
+        return Result.ok(consultationService.getFarmerPendingConsultations(currentUserId(), page, size));
+    }
+
     @PutMapping("/reply/{id}")
     public Result<Void> reply(@PathVariable Long id, @RequestBody Map<String, String> body) {
         consultationService.replyConsultation(id, body.get("reply"), currentUserId());

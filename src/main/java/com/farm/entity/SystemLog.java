@@ -1,6 +1,7 @@
 package com.farm.entity;
 
 import com.baomidou.mybatisplus.annotation.IdType;
+import com.baomidou.mybatisplus.annotation.TableField;
 import com.baomidou.mybatisplus.annotation.TableId;
 import com.baomidou.mybatisplus.annotation.TableName;
 import lombok.Data;
@@ -13,6 +14,7 @@ public class SystemLog {
     @TableId(type = IdType.AUTO)
     private Long id;
 
+    @TableField(exist = false)
     private String module;
     private String operation;
     private String method;

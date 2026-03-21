@@ -73,7 +73,10 @@ public class ProductController {
     @GetMapping("/all")
     public Result<IPage<Product>> all(@RequestParam(defaultValue = "1") int page,
                                        @RequestParam(defaultValue = "10") int size,
+                                       @RequestParam(required = false) Long categoryId,
+                                       @RequestParam(required = false) String keyword,
                                        @RequestParam(required = false) Integer status) {
-        return Result.ok(productService.getProductList(page, size, null, null, status));
+        // 管理端接口：adminMode=true，不强制过滤 status=1，可查全部状态产品
+        return Result.ok(productService.getProductList(page, size, categoryId, keyword, status, true));
     }
 }

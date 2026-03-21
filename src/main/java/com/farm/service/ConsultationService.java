@@ -22,6 +22,13 @@ public class ConsultationService {
         return consultationMapper.selectPage(new Page<>(page, size), qw);
     }
 
+    /**
+     * 查询指定农户名下产品的待回复咨询
+     */
+    public IPage<Consultation> getFarmerPendingConsultations(Long farmerId, int page, int size) {
+        return consultationMapper.selectFarmerPending(new Page<>(page, size), farmerId);
+    }
+
     public void addConsultation(Consultation consultation) {
         consultation.setStatus(0); // 待回复
         consultationMapper.insert(consultation);
