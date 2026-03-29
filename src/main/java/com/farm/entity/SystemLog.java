@@ -1,0 +1,28 @@
+package com.farm.entity;
+
+import com.baomidou.mybatisplus.annotation.IdType;
+import com.baomidou.mybatisplus.annotation.TableField;
+import com.baomidou.mybatisplus.annotation.TableId;
+import com.baomidou.mybatisplus.annotation.TableName;
+import lombok.Data;
+
+import java.time.LocalDateTime;
+
+@Data
+@TableName("system_log")
+public class SystemLog {
+    @TableId(type = IdType.AUTO)
+    private Long id;
+
+    @TableField(exist = false)
+    private String module;
+    private String operation;
+    private String method;
+    private String params;
+    private String ip;
+    private String username;
+    private Integer status;
+    private String errorMsg;
+    private Long executionTime;
+    private LocalDateTime createTime;
+}
