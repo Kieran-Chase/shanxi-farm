@@ -4,7 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0d176e6a-de2f-4646-9d2f-332f4fcebb26" name="更改" comment="commit" />
+    <list default="true" id="0d176e6a-de2f-4646-9d2f-332f4fcebb26" name="更改" comment="Merge branch 'master' of https://github.com/Kieran-Chase/shanxi-farm&#10;&#10;# Conflicts:&#10;#&#9;.idea/jarRepositories.xml&#10;#&#9;.idea/workspace.xml&#10;#&#9;src/main/java/com/farm/controller/OrderController.java&#10;#&#9;src/main/java/com/farm/service/OrderService.java&#10;#&#9;target/classes/com/farm/controller/OrderController.class&#10;#&#9;target/classes/com/farm/service/OrderService.class">
+      <change afterPath="$PROJECT_DIR$/.claude/settings.local.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/sql/shanxi_farm.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/system_log.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,21 +18,21 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Kieran-Chase"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Kieran-Chase&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Kieran-Chase/shanxi-farm.git",
-    "accountId": "7b6c587f-8133-4d7e-8449-5794077cf861"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Kieran-Chase/shanxi-farm.git&quot;,
+    &quot;accountId&quot;: &quot;7b6c587f-8133-4d7e-8449-5794077cf861&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
   <component name="ProjectId" id="3BHpKXGj5wdw9KveRZHpYbNeJHr" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -45,7 +50,7 @@
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "Spring Boot.FarmApplication.executor": "Run",
     "WebServerToolWindowFactoryState": "false",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "正在合并 master",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "E:/桌面/山西毕设/backend",
     "node.js.detected.package.eslint": "true",

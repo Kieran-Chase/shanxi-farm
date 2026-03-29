@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find D:\\\\xwechat_files\\\\wxid_zrme1zdqrisy22_37b1\\\\msg\\\\file\\\\2026-03\\\\shanxi-farm\\(1\\)\\\\shanxi-farm\\\\backend:*)",
+      "Bash(ls:*)",
+      "Bash(find:*)"
+    ]
+  }
+}
